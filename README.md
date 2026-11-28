@@ -6,14 +6,12 @@ e otimização de aplicações web utilizando o Google Lighthouse.
 
 ## Sobre o projeto
 
-A Nexa Tech é uma empresa fictícia de tecnologia, cujo site
-institucional foi desenvolvido como uma Single Page
-Application (SPA), utilizando tecnologias web nativas,
-sem a necessidade de frameworks ou bibliotecas externas.
+A Nexa Tech é uma empresa fictícia de tecnologia. Seu site institucional
+tem duas páginas estáticas, Home e Sobre, com navegação por links HTML
+e estilos compartilhados.
 
-A aplicação contém intencionalmente oportunidades de melhoria
-que deverão ser identificadas, analisadas e solucionadas
-durante a atividade prática.
+As melhorias da auditoria incluem navegação por teclado, contraste de
+texto, títulos e descrições específicos por página e imagens otimizadas.
 
 ## Demonstração
 
@@ -25,7 +23,6 @@ https://davifelipef.github.io/lighthouse-project/
 
 - HTML5
 - CSS3
-- JavaScript
 - Git e GitHub
 - GitHub Pages
 - Google Lighthouse
